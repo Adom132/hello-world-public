@@ -1,2 +1,2 @@
 # hello-world-public
-A public demo repository created with GitHub Copilot.
+A test repo for the Spring 2026 Project.
